@@ -2,8 +2,8 @@
 ---
 
 <img width="1698" height="920" alt="Image" src="https://github.com/user-attachments/assets/2b6b9eef-ecba-4a5d-88c5-106614ca37b9" />
-# USER Screen Doc
 
+## USER Screen Doc
 ### Screen 1: Trip Setup (One Way)
 - **Purpose:** Allows the user to define a single, point-to-point trip by selecting pickup and drop-off locations.
 - **UI Components:**
