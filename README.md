@@ -1,9 +1,9 @@
 
 ---
+<img width="1698" height="920" alt="Image" src="https://github.com/user-attachments/assets/f4794c10-00ac-4098-8391-e677f61642ac" />
 
-<img width="1698" height="920" alt="Image" src="https://github.com/user-attachments/assets/2b6b9eef-ecba-4a5d-88c5-106614ca37b9" />
 
-## USER Screen Doc
+# USER SCREEN DOCS 
 ### Screen 1: Trip Setup (One Way)
 - **Purpose:** Allows the user to define a single, point-to-point trip by selecting pickup and drop-off locations.
 - **UI Components:**
@@ -146,4 +146,3 @@
 | `POST` | `/api/v1/ride/:id/cancel` | **Body:** `{ "reason": "string" }`. | Screen 3 |
 | `POST` | `/api/v1/tracking/share` | **Body:** `{ "ride_id": "string", "recipients": [] }`. Returns public tracking URL. | Screen 5 |
 | `POST` | `/api/v1/ride/:id/rating` | **Body:** `{ "score": number, "tip_amount": number }`. | Screen 7 |
-
